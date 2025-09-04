@@ -17,3 +17,7 @@ that the user can purchase, with a calculator that provides:
 #include <iostream>
 
 using namespace std;
+
+int main() {
+
+}
