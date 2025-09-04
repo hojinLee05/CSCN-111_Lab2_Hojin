@@ -33,4 +33,11 @@ int main() {
     const double taxRate = 0.05;
     double totalCost, salesTax, finalCost;
 
+    //User Input
+    cout << "Enter the price per roll: $";
+    cin >> price;
+    cout << "How many rolls do you want to purchase? >> ";
+    cin >> quantity;
+
+
 }
