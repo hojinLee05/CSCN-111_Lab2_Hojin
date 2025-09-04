@@ -39,5 +39,9 @@ int main() {
     cout << "How many rolls do you want to purchase? >> ";
     cin >> quantity;
 
+    //Calculations
+    totalCost = price * quantity;
+    salesTax = totalCost * taxRate;
+    finalCost = totalCost + salesTax;
 
 }
