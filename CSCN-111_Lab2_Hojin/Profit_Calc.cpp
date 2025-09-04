@@ -44,4 +44,15 @@ int main() {
     salesTax = totalCost * taxRate;
     finalCost = totalCost + salesTax;
 
+    //Receipt Output
+    cout << "\nFINAL BILL" << endl;
+    cout << "==========================================" << endl;
+    cout << "Rolls:      " << quantity << endl;
+    cout << "x cost:    $" << price << endl;
+    cout << "------------------------------------------" << endl;
+    cout << "Subtotal:  $" << totalCost << endl;
+    cout << "+ Tax:     $" << salesTax << endl;
+    cout << "------------------------------------------" << endl;
+    cout << "Total:     $" << finalCost << endl;
+
 }
