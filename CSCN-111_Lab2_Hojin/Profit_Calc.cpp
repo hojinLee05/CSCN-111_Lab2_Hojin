@@ -55,4 +55,11 @@ int main() {
     cout << "------------------------------------------" << endl;
     cout << "Total:     $" << finalCost << endl;
 
+    cout << "\nThank you for your interest in Jin's Gimbab House!";
+    return 0;
+
+
+
+
+
 }
