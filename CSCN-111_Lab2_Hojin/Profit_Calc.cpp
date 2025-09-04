@@ -27,4 +27,10 @@ int main() {
     cout << "and we specialize in fresh, delicious Korean Original Gimbab. " << endl;
     cout << "This program will calculate your final bill including tax." << endl << endl;
 
+    //Variables
+    int quantity;
+    double price;
+    const double taxRate = 0.05;
+    double totalCost, salesTax, finalCost;
+
 }
