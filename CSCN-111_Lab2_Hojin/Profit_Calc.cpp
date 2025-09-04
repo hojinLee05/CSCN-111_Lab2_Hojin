@@ -19,7 +19,7 @@ that the user can purchase, with a calculator that provides:
 using namespace std;
 
 int main() {
-    //Introduce and Description
+    //Introduction and Description
     cout << "= = = = = = = = = = = = = = = = = = = =" << endl;
     cout << "    Welcome to Jin's Gimbab House!" << endl;
     cout << "= = = = = = = = = = = = = = = = = = = =" << endl;
