@@ -15,3 +15,5 @@ that the user can purchase, with a calculator that provides:
 
 // Preprocessor Libraries
 #include <iostream>
+
+using namespace std;
