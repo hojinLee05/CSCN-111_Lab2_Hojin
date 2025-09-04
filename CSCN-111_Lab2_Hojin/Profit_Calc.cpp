@@ -19,5 +19,12 @@ that the user can purchase, with a calculator that provides:
 using namespace std;
 
 int main() {
+    //Introduce and Description
+    cout << "= = = = = = = = = = = = = = = = = = = =" << endl;
+    cout << "    Welcome to Jin's Gimbab House!" << endl;
+    cout << "= = = = = = = = = = = = = = = = = = = =" << endl;
+    cout << "We provide variety of Korean foods, " << endl;
+    cout << "and we specialize in fresh, delicious Korean Original Gimbab. " << endl;
+    cout << "This program will calculate your final bill including tax." << endl << endl;
 
 }
